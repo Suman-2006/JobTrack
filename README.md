@@ -187,5 +187,5 @@ Full test matrix and live verification results are documented in [docs/TESTING_R
 - **Known Limitations:** Live forgot-password email delivery requires configuring `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`, and `FRONTEND_URL` in `backend/.env` (no dev console fallback is used; unconfigured SMTP returns `503`); interactive browser E2E checks across all 3 roles should be completed manually; Recharts creates a single >500 kB JS chunk warning during Vite build; notifications poll every 45 seconds rather than pushing via WebSockets.
 - **Future Improvements:** Route-level `React.lazy()` code splitting, Socket.IO real-time notifications, `.ics` calendar invites, CSV/PDF reports for recruiters/admins, and Playwright E2E tests.
 
----
+
 
