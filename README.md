@@ -181,15 +181,6 @@ Full test matrix and live verification results are documented in [docs/TESTING_R
 
 ---
 
-## Screenshots
-
-_Add screenshots of your running application before submission:_
-- Landing Page
-- Job Seeker Dashboard, Find Jobs, Resume Preview Modal & Application Timeline
-- Recruiter Dashboard, Job Posting Form & Applicant Management
-- Admin Dashboard, Company & Job Moderation
-
----
 
 ## Known Limitations & Future Improvements
 
@@ -198,15 +189,3 @@ _Add screenshots of your running application before submission:_
 
 ---
 
-## GitHub Submission Commands
-
-Run these from the project root after verifying `.env` is excluded by `.gitignore`:
-```bash
-git init
-git add .
-git status   # Confirm backend/.env and frontend/.env are NOT listed!
-git commit -m "Complete JobTrack MERN Job Portal & Application Tracking System"
-git branch -M main
-git remote add origin https://github.com/<your-username>/JobTrack.git
-git push -u origin main
-```
