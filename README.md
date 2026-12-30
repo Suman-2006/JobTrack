@@ -176,9 +176,8 @@ Full test matrix and live verification results are documented in [docs/TESTING_R
 - [docs/PROJECT_DOCUMENTATION.md](./docs/PROJECT_DOCUMENTATION.md) — Full technical report with Mermaid architecture & ER diagrams
 - [docs/API_DOCUMENTATION.md](./docs/API_DOCUMENTATION.md) — Complete REST endpoint reference
 - [docs/TESTING_REPORT.md](./docs/TESTING_REPORT.md) — Actual automated & live test results
-- [docs/CODE0_USAGE.md](./docs/CODE0_USAGE.md) — Template for 5 genuine Code0 VS Code activities
 - [docs/PROJECT_EXPLANATION.md](./docs/PROJECT_EXPLANATION.md) — Beginner-friendly walkthrough & 3-minute interview demo script
-- [docs/FINAL_ASSESSMENT_CHECKLIST.md](./docs/FINAL_ASSESSMENT_CHECKLIST.md) — Frigga Cloud submission checklist
+
 
 ---
 
